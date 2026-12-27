@@ -1,0 +1,14 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Данные и артефакты
+data/
+*.csv
+*.tsv
+*.pkl
+.DS_Store
