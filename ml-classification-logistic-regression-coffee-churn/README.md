@@ -55,8 +55,3 @@ pip install -r requirements.txt
 jupyter notebook churn_coffee_portfolio.ipynb
 ```
 
-## Примечания
-
-- Параметр `penalty` в `LogisticRegression` устарел в новых версиях sklearn и будет удалён. Для будущих версий его нужно заменить на `l1_ratio`.
-- Регион исключён из модели, его вклад не проверялся.
-- Результаты получены на одном разбиении данных.
