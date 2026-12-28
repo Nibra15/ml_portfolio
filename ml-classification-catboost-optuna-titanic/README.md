@@ -47,7 +47,4 @@ ml-classification-catboost-optuna-titanic/
 2. Установить зависимости: `pip install -r requirements.txt`.
 3. Запустить `titanic_catboost_optuna.ipynb`.
 
-## Примечания
 
-- Random seed зафиксирован (42) в разбиении, CatBoost и Optuna.
-- В ноутбуке сохранены выводы выполнения (логи обучения CatBoost и Optuna).
